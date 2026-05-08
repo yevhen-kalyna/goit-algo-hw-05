@@ -1,0 +1,29 @@
+
+=== Article 1  (length: 12,658 chars) ===
+
+  Pattern [existing] = 'алгоритм' (len=8)
+    Boyer-Moore              7.100 µs  (found at index 206)
+    Knuth-Morris-Pratt      11.896 µs  (found at index 206)
+    Rabin-Karp              34.479 µs  (found at index 206)
+
+  Pattern [fake] = 'квантовий_суперкомпілятор_42' (len=28)
+    Boyer-Moore            126.221 µs  (found at index -1)
+    Knuth-Morris-Pratt     678.183 µs  (found at index -1)
+    Rabin-Karp               2.021 ms  (found at index -1)
+
+=== Article 2  (length: 17,590 chars) ===
+
+  Pattern [existing] = 'рекомендаційної системи' (len=23)
+    Boyer-Moore              3.262 µs  (found at index 52)
+    Knuth-Morris-Pratt       5.550 µs  (found at index 52)
+    Rabin-Karp              11.725 µs  (found at index 52)
+
+  Pattern [fake] = 'блокчейн_нейроінтерфейс_42' (len=26)
+    Boyer-Moore            171.838 µs  (found at index -1)
+    Knuth-Morris-Pratt     952.712 µs  (found at index -1)
+    Rabin-Karp               2.851 ms  (found at index -1)
+
+=== Summary ===
+  Article 1: fastest = Boyer-Moore  (sum  133.321 µs)
+  Article 2: fastest = Boyer-Moore  (sum  175.100 µs)
+  Overall fastest: Boyer-Moore  (sum  308.421 µs)
